@@ -23,7 +23,7 @@ A responsive sample restaurant website that introduces Spice Garden, its service
 3. Open `index.html` in a modern browser. No server or installation is required.
 
 ## Live link
-[Add your published website link here]
+[https://asifa-spice-garden.vercel.app/]
 
 ## Screenshots
-[Add website screenshots here]
+[View Screenshots](Spice_Garden_Screenshots.pdf)
