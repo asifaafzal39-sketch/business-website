@@ -1,0 +1,98 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Spice Garden serves delicious sample Pakistani meals for dine-in, takeaway, and delivery.">
+  <title>Spice Garden | Fresh Flavours, Warm Welcome</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home">Spice <span>Garden</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation menu"><span></span><span></span><span></span></button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#pricing">Deals</a></li><li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content container">
+        <p class="eyebrow">GOOD FOOD, GOOD COMPANY</p>
+        <h1>A little spice.<br>A lot of heart.</h1>
+        <p>Gather around for fresh flavours and warm hospitality at Spice Garden.</p>
+        <a class="button" href="#contact">Book a Table</a>
+      </div>
+    </section>
+
+    <section class="section container about" id="about">
+      <div><p class="eyebrow">OUR STORY</p><h2>Welcome to Spice Garden</h2></div>
+      <p>We bring people together over comforting meals inspired by the colours and flavours of Pakistan. From a relaxed family dinner to a quick lunch, our sample restaurant is a place to enjoy good food and feel at home.</p>
+    </section>
+
+    <section class="section section-tint" id="services">
+      <div class="container"><p class="eyebrow">HOW WE SERVE</p><h2>Made for your moment</h2>
+        <div class="card-grid services-grid">
+          <article class="card"><span class="card-icon" aria-hidden="true">🍽</span><h3>Dine-in</h3><p>Settle in, share a meal, and enjoy a warm welcome.</p></article>
+          <article class="card"><span class="card-icon" aria-hidden="true">🥡</span><h3>Takeaway</h3><p>Your favourites, carefully packed and ready to go.</p></article>
+          <article class="card"><span class="card-icon" aria-hidden="true">🛵</span><h3>Home Delivery</h3><p>Enjoy a comforting meal from the comfort of home.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="gallery">
+      <p class="eyebrow">A TASTE OF THE GARDEN</p><h2>Fresh from our kitchen</h2>
+      <div class="gallery-grid">
+        <img src="image/1.jpg" alt="BBQ platter" loading="lazy">
+        <img src="image/2.jpg" alt="Chicken biryani" loading="lazy">
+        <img src="image/3.jpg" alt="Chicken karahi" loading="lazy">
+        <img src="image/4.jpg" alt="Cold drinks" loading="lazy">
+        <img src="image/5.jpg" alt="Dessert" loading="lazy">
+        <img src="image/6.jpg" alt="Fresh naan" loading="lazy">
+      </div>
+    </section>
+
+    <section class="section section-tint" id="reviews">
+      <div class="container"><p class="eyebrow">KIND WORDS</p><h2>Guest notes</h2><p class="sample-note">Sample reviews for demonstration</p>
+        <div class="card-grid">
+          <article class="card review"><p>“A lovely place to share a relaxed meal. The flavours were wonderful.”</p><h3>— Ayesha K.</h3><small>Sample review</small></article>
+          <article class="card review"><p>“Friendly service and a cosy atmosphere. We will be back!”</p><h3>— Hamza R.</h3><small>Sample review</small></article>
+          <article class="card review"><p>“The family deal made dinner easy, and everyone found a favourite.”</p><h3>— Sana M.</h3><small>Sample review</small></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="pricing">
+      <p class="eyebrow">A GOOD MEAL FOR EVERY TABLE</p><h2>Sample dining deals</h2>
+      <div class="card-grid pricing-grid">
+        <article class="card price-card"><h3>Single</h3><p class="price">PKR 1,200</p><p>One main, naan, and a drink</p><a href="#contact" class="text-link">Ask us about it</a></article>
+        <article class="card price-card featured"><span class="tag">GREAT TO SHARE</span><h3>Couple</h3><p class="price">PKR 2,800</p><p>Two mains, naan, and two drinks</p><a href="#contact" class="text-link">Ask us about it</a></article>
+        <article class="card price-card"><h3>Family</h3><p class="price">PKR 5,500</p><p>Four mains, naan, sides, and drinks</p><a href="#contact" class="text-link">Ask us about it</a></article>
+      </div>
+      <p class="fine-print">Sample prices are for this demonstration website.</p>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-layout">
+        <div><p class="eyebrow">COME SAY HELLO</p><h2>Let’s save you a seat</h2><p>Send a booking request using the form. It is a frontend demo and does not send your details.</p></div>
+        <form id="contact-form" novalidate>
+          <div class="form-row"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required aria-describedby="name-error"><small class="error" id="name-error"></small></div>
+          <div class="form-row"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error"><small class="error" id="email-error"></small></div>
+          <div class="form-row"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="03XXXXXXXXX" required aria-describedby="phone-error"><small class="error" id="phone-error"></small></div>
+          <div class="form-row"><label for="message">Message</label><textarea id="message" name="message" rows="4" required aria-describedby="message-error"></textarea><small class="error" id="message-error"></small></div>
+          <button class="button" type="submit">Send booking request</button>
+          <p class="success-message" id="form-success" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content"><div><a class="brand footer-brand" href="#home">Spice <span>Garden</span></a><p>12 Garden Road, Lahore, Pakistan</p></div><div><h2>Opening hours</h2><p>Daily: 12:00 PM – 11:00 PM</p></div><p class="copyright">© 2026 Spice Garden · Sample restaurant</p></div>
+  </footer>
+</body>
+</html>
